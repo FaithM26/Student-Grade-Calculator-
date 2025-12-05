@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+</head>
+<body>
+
+<h1>Library Management System</h1>
+
+<h2>Add New Book</h2>
+<form action="book.php" method="post">
+    <label for="title">Title:</label>
+    <input type="text" id="title" name="title" required><br><br>
+    
+    <label for="author">Author:</label>
+    <input type="text" id="author" name="author" required><br><br>
+    
+    <label for="isbn">ISBN:</label>
+    <input type="text" id="isbn" name="isbn" required><br><br>
+    
+    <label for="genre">Genre:</label>
+    <input type="text" id="genre" name="genre" required><br><br>
+    
+    <input type="submit" name="add_book" value="Add Book">
+</form>
+
+<h2>Search Book by Title</h2>
+<form action="book.php" method="get">
+    <label for="search_title">Book Title:</label>
+    <input type="text" id="search_title" name="search_title" required><br><br>
+    <input type="submit" value="Search Book">
+</form>
+
+<h2>Display All Books</h2>
+<form action="book.php" method="post">
+    <input type="submit" name="display_books" value="Display All Books">
+</form>
+
+</body>
+</html>
